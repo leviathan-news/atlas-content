@@ -1,6 +1,6 @@
 # LayerZero, Explained
 
-> In-depth explainer on LayerZero, the omnichain messaging protocol behind OFT tokens and cross-chain DeFi, covering ZRO governance, DVN-based security, the $292M KelpDAO rsETH exploit, migrations to Chainlink CCIP, and the protocol’s evolving outlook.
+> LayerZero is a modular cross-chain messaging protocol. Its flexibility can unify applications and assets across networks, but the same app-controlled security model makes verifier selection, permissions, monitoring, and governance decisive sources of risk.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/layerzero)**
 
