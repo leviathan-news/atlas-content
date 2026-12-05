@@ -1,6 +1,6 @@
 # SpaceX, Explained
 
-> Deep explainer on how SpaceX’s IPO, Bitcoin holdings, AI push and record launch capacity intersect with tokenized stocks, Hyperliquid perps and multi‑chain RWAs, making SPCX a flagship real‑world asset for crypto markets.
+> SpaceX sits at the intersection of tokenized equities, perpetual futures, Bitcoin treasury strategy, satellite connectivity and AI infrastructure—but each form of on-chain exposure carries different rights, plumbing and risks.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/spacex)**
 
