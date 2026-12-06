@@ -1,6 +1,6 @@
 # ZachXBT, Explained
 
-> Deep explainer on ZachXBT, the pseudonymous on-chain crypto sleuth tracing hacks, scams and laundering across BTC, stablecoins and DeFi, his methods, major cases, market impact, and what his investigations mean for traders and builders.
+> How ZachXBT combines blockchain tracing and open-source intelligence, where his investigations have had real impact, and what his unusual role reveals about accountability, evidence, and risk in crypto.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/zachxbt)**
 
