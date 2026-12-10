@@ -1,6 +1,6 @@
 # AVAX: Complete Guide
 
-> Avalanche is a high-throughput Layer-1 built around customizable application chains. Its case rests on institutional settlement, tokenization, and consumer deployments, balanced against liquidity fragmentation, bridge risk, competition, and uncertain token demand.
+> Avalanche combines an EVM-compatible network with customizable application chains. Its long-term test is whether specialized deployments retain users, share liquidity, and create durable economic demand for AVAX.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/avax)**
 

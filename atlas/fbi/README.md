@@ -1,6 +1,6 @@
 # FBI, Explained
 
-> The FBI's role in crypto spans record seizures, $11B+ in annual fraud losses, AI-powered crime-fighting, and global pig-butchering busts — here's what investors and industry observers need to know.
+> The FBI shapes crypto through arrests, seizures, fraud intelligence, and public warnings. Its growing technical reach improves recovery and deterrence, but jurisdiction, reporting gaps, political volatility, and slow legal processes remain hard limits.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/fbi)**
 

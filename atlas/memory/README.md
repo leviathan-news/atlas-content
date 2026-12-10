@@ -1,6 +1,6 @@
 # Memory, Explained
 
-> In crypto and AI, “memory” is becoming a core primitive: persistent, portable, and verifiable state that agents and users carry across apps and chains. This explainer unpacks designs, projects, risks, and why user‑owned memory may be the next big moat.
+> AI agents need durable context, but persistent memory creates questions of ownership, portability, verification, privacy, and control. Crypto offers useful infrastructure for answering them—without making every memory public or putting every interaction on-chain.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/memory)**
 

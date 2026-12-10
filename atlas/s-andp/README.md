@@ -1,6 +1,6 @@
 # S&P, Explained
 
-> The S&P 500 is becoming more than crypto’s benchmark competitor. It is a macro signal, a hedging market, and an increasingly composable form of equity exposure whose offchain dependencies remain essential.
+> The S&P 500 is becoming more than crypto’s comparison point. As funds, derivatives, event contracts, and collateral bring its exposure onchain, users must distinguish familiar index economics from the new legal, technical, and market risks of each wrapper.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/s-andp)**
 
