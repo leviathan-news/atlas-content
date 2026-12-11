@@ -1,6 +1,6 @@
 # BitMine, Explained
 
-> BitMine Immersion Technologies (BMNR) is a NYSE‑listed Bitcoin and Ethereum firm that evolved into a major Ethereum treasury, using aggressive ETH accumulation, staking via MAVAN and a 9.5% preferred share to offer public‑market exposure to Ethereum‑backed yield.
+> BitMine evolved from an immersion-cooled Bitcoin miner into an Ethereum treasury and staking company. Its model combines concentrated ETH exposure, validator income and capital-markets engineering—with unusually large upside and equally unusual balance-sheet risk.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/bitmine)**
 
