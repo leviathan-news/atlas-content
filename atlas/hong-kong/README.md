@@ -1,6 +1,6 @@
 # Hong Kong, Explained
 
-> Hong Kong is building a tightly regulated bridge between crypto and institutional finance, combining licensed exchanges, stablecoin supervision, tokenized securities, and experiments spanning public blockchains, Web3, and AI.
+> Hong Kong is testing whether digital assets can become regulated financial infrastructure. Its model joins licensed exchanges, supervised stablecoins, tokenized securities, compliance, and accountable automation—gaining institutional access at the cost of permissionless freedom.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/hong-kong)**
 
