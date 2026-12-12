@@ -1,6 +1,6 @@
 # Canton Network, Explained
 
-> Canton is a public blockchain built around confidential, interoperable financial workflows. Its wager is that institutions will move real assets onchain only when privacy, compliance, settlement, and existing market structures work together.
+> Canton is an institution-focused layer-1 that combines selective privacy, application-level controls, and atomic settlement. Its test is whether connected markets can reduce financial fragmentation without concentrating power or recreating private silos.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/cantonnetwork)**
 
