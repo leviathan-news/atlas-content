@@ -1,6 +1,6 @@
 # Russia, Explained
 
-> Deep dive on Russia’s evolving crypto regime, from domestic regulation and the digital ruble to sanctions, ruble stablecoins and Western crackdowns, helping investors and builders navigate one of crypto’s most geopolitically charged markets.
+> Russia treats crypto as investable property, restricts its domestic payment use, and explores controlled cross-border settlement while sanctions reshape exchanges, stablecoins, banking, mining, and the digital ruble.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/russia)**
 
