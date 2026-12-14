@@ -1,6 +1,6 @@
 # Hacker, Explained
 
-> A durable guide to crypto hackers: black hats, white hats, state-backed groups, exchange breaches, DeFi exploits, phishing, malware, AI-enabled attacks, laundering, and the defenses that matter.
+> Crypto hackers include defenders, criminals, gray hats, and state-backed teams. Understanding them means identifying which layer failed, what authority was abused, and how code, custody, operations, and incentives shaped the outcome.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/hacker)**
 
