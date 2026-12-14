@@ -1,6 +1,6 @@
 # Pools, Explained
 
-> Crypto pools aggregate capital, computing power, or rewards under shared rules. This guide explains liquidity, lending, mining, staking, incentive, stablecoin, and institutional pools—and the risks each structure redistributes.
+> Crypto pools coordinate capital, computing power, security, or rewards under shared rules. This guide explains how liquidity, lending, mining, staking, stablecoin, incentive, and grant pools work—and where each structure concentrates risk.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/pools)**
 
