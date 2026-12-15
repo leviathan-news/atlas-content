@@ -1,6 +1,6 @@
 # Microsoft, Explained
 
-> Deep dive on Microsoft’s role in crypto: from Azure AI infrastructure and OpenAI partnership to Web3 ventures, security research on crypto-stealing malware, and quantum risks to Bitcoin, with analysis for traders, builders, and DeFi institutions.
+> Microsoft does not need a blockchain or token to shape crypto. Azure, OpenAI, Copilot, GitHub, security research, gaming, and quantum computing place it beneath many of the systems on which digital-asset markets depend.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/microsoft)**
 
