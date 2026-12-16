@@ -1,6 +1,6 @@
 # Tokenized Money Market Fund, Explained
 
-> A clear, neutral explainer on tokenized money market funds: how they work, why they matter as onchain collateral and stablecoin reserves, and the institutional push from JPMorgan, BlackRock, Circle and others.
+> Tokenized money market funds put regulated Treasury and repo exposure on blockchain rails, combining yield with programmable settlement while introducing new liquidity, custody, compliance and concentration risks.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/tokenized-money-market-fund)**
 
