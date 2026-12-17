@@ -1,6 +1,6 @@
 # Arc, Explained
 
-> Arc brings USDC gas, deterministic finality, integrated FX, selective privacy, and structured payment data into one Circle-led chain. Its promise is coherent financial infrastructure; its defining risk is concentrated control.
+> Arc integrates stablecoin payments, foreign exchange, privacy, metadata, and settlement under Circle’s influence. Its coherence may improve financial workflows, but it concentrates governance, issuer, and infrastructure risk.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/arc)**
 
