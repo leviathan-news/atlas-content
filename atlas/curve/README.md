@@ -1,6 +1,6 @@
 # Curve, Explained
 
-> Curve began as a specialized exchange for near-parity assets. Its larger significance is the stack built around that exchange: vote-directed liquidity, soft-liquidation lending, crvUSD, and markets that turn LP positions into productive collateral.
+> Curve began as a specialized exchange for correlated assets. It now links market making, liquidity incentives, stablecoin issuance, soft liquidation, and isolated lending into one increasingly integrated financial stack.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/curve)**
 
