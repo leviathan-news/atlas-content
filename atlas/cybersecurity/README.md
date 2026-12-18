@@ -1,6 +1,6 @@
 # Cybersecurity, Explained
 
-> In‑depth guide to crypto cybersecurity, explaining key risks, AI’s dual role, Anthropic/OpenAI models, regulation, and best practices for wallets, DeFi, and institutions as digital assets integrate with global finance.
+> Crypto security protects financial authority across code, keys, infrastructure, and people. This guide explains wallet, protocol, bridge, AI, institutional, and long-term risks—and the controls that limit irreversible losses.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/cybersecurity)**
 
