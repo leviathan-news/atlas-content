@@ -1,6 +1,6 @@
 # JPMorgan, Explained
 
-> JPMorgan is both crypto's loudest institutional critic and one of its most consequential infrastructure builders — fighting stablecoin regulation while deploying Kinexys and a 2027 tokenized deposit network.
+> JPMorgan opposes parts of crypto’s market structure while building blockchain payment rails of its own. Its strategy is less contradictory than it looks: preserve bank money, control settlement infrastructure, and shape the rules governing both.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/jpmorgan)**
 
