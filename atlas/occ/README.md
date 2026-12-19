@@ -1,6 +1,6 @@
 # OCC, Explained
 
-> The OCC has moved from interpreting whether banks may handle crypto to defining how federally supervised custody, trust banking, and stablecoin issuance work—and what firms must surrender for that legitimacy.
+> The OCC is becoming the federal control point for crypto custody, stablecoin issuance, and tokenized banking—not through broad crypto regulation, but through charters, activity permissions, and continuous supervision.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/occ)**
 
