@@ -1,6 +1,6 @@
 # Perps, Explained
 
-> Perpetual futures dominate crypto derivatives—here's how they work, who's building them (Hyperliquid, Coinbase, PancakeSwap), and how perps are expanding into stocks, pre-IPO equity, and AI-driven trading.
+> Perpetual futures turn leverage, funding and liquidation into an always-on market structure. Their next phase extends beyond crypto into equities, commodities, private assets and automated trading—but execution quality and risk still decide which venues endure.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/perps)**
 
