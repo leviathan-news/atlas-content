@@ -1,6 +1,6 @@
 # Lending, Explained
 
-> Deep explainer on crypto lending, covering DeFi protocols like Aave, Morpho and Curve, the role of USDC and stablecoins, risk and liquidation mechanics, institutional adoption, and how onchain credit differs from traditional loans.
+> Crypto lending moves capital through centralized platforms and smart-contract markets. Its defining mechanics—overcollateralization, variable rates, liquidations, and public settlement—make credit more programmable while introducing distinct market and protocol risks.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/lending)**
 
