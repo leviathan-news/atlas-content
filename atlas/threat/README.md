@@ -1,6 +1,6 @@
 # Threat, Explained
 
-> In crypto, “threat” spans malware, state-backed hacks, AI and quantum risks, as well as regulatory and systemic pressures on Bitcoin and stablecoins. This explainer defines threats, shows how they shape digital asset security, and outlines emerging defenses and migration plans.
+> Crypto threats range from phishing and bridge exploits to state-backed theft, AI-assisted attacks, regulatory shocks, and quantum risk. The durable response is disciplined threat modeling: distinguish threats from vulnerabilities, rank their consequences, and keep defenses adaptable.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/threat)**
 
