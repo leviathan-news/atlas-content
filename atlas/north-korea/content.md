@@ -56,7 +56,7 @@ The dual use is what makes the scheme distinctive. A remote worker may perform r
 
 For the industry, the implication is uncomfortable but specific. The adversary is able to approach as an attacker, applicant, contractor, recruiter, collaborator, investor, or community member. Security programs built solely around malicious inbound traffic miss the possibility that the person receiving credentials was itself the intrusion vector.
 
-## From WannaCry to Web3: The Evolution of DPRK Cyber Operations
+## From WannaCry to Web3
 
 For much of the broader public, the first vivid connection between a state-backed cyber operation and cryptocurrency came with WannaCry in May 2017. The ransomware spread across more than 200,000 computers in over 150 countries, encrypting files and demanding bitcoin. Major organizations were disrupted, including the United Kingdom’s National Health Service, where hospitals diverted ambulances and rescheduled care.
 
@@ -76,7 +76,7 @@ The attacker did not need to choose between code and people. Software vulnerabil
 
 Blockchain analytics improved in parallel. Investigators learned to follow funds across swaps, bridges, and services, cluster wallets based on observed behavior, and connect new thefts to older laundering infrastructure. Public attribution became more detailed, though never infallible. On-chain evidence can show where assets moved and which services touched them; it does not by itself reveal the person at the keyboard.
 
-This evidentiary boundary matters. Shared addresses, timing, and laundering patterns can strengthen attribution, but robust conclusions usually combine blockchain evidence with intrusion forensics, malware analysis, infrastructure overlaps, intelligence, and victim reporting. Treating a wallet label as a complete proof mistakes an investigative output for the full investigation.
+This evidentiary boundary matters. Shared addresses, timing, and laundering patterns can strengthen attribution, but robust conclusions usually combine blockchain evidence with intrusion forensics, malware analysis, infrastructure overlaps, intelligence, and victim reporting. Treating a wallet label as complete proof mistakes an investigative output for the full investigation.
 
 ### Why the Human Target Became Central
 
@@ -274,7 +274,7 @@ Public visibility can increase risk. Founders and developers often disclose role
 
 For project insiders, personal security is part of protocol security. A multisig signer’s home network, password manager, email account, and recovery process can matter as much as an audited contract. Projects should support signers with managed devices, clear procedures, and rehearsed incident response rather than treating key custody as an individual hobby.
 
-## Global Response: Sanctions, Law Enforcement, and Industry Defense
+## Global Response: Sanctions, Enforcement, and Industry Defense
 
 Governments, multilateral bodies, analytics firms, exchanges, stablecoin issuers, and industry groups have all tried to disrupt DPRK-linked operations. Results remain mixed because crypto is global, services operate under different laws, and attackers can change assets and networks quickly.
 
