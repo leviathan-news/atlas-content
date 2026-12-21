@@ -1,6 +1,6 @@
 # UK, Explained
 
-> The UK is moving crypto into a purpose-built financial-services regime. Its prospects now turn on authorisation, stablecoin economics, banking access, enforcement and whether tokenisation can strengthen London’s established markets.
+> The UK is moving crypto into a purpose-built financial-services regime. Its prospects depend on whether authorisation, stablecoin rules, banking access and market safeguards can protect users without making the regulated market commercially irrelevant.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/uk)**
 
