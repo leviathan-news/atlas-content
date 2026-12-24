@@ -1,6 +1,6 @@
 # Bond, Explained
 
-> Bonds shape crypto through interest rates, institutional allocation, tokenized collateral, Bitcoin-linked credit, and DeFi incentives. The key is to identify the obligation beneath the label and compare each return with the risks required to earn it.
+> Bonds shape crypto’s cost of capital, provide the benchmark for DeFi yields, and increasingly move through blockchain-based settlement and collateral systems. The key is to distinguish genuine debt from token incentives—and digital access from legal protection.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/bond)**
 

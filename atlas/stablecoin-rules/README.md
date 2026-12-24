@@ -1,6 +1,6 @@
 # Stablecoin Rules, Explained
 
-> Stablecoin regulation is turning crypto’s settlement asset into supervised financial infrastructure. The decisive questions now concern reserves, redemption, identity, secondary markets, yield, and whether regulated tokens can remain usable on open networks.
+> Stablecoin regulation is turning crypto-native tokens into supervised financial infrastructure. The decisive questions concern reserves, redemption, illicit-finance controls, bank funding, yield, and whether public-chain composability survives.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/stablecoin-rules)**
 

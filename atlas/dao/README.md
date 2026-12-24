@@ -1,6 +1,6 @@
 # DAO, Explained
 
-> DAOs turn governance into programmable infrastructure, but token voting alone does not create decentralization. This guide explains how DAOs allocate power, execute decisions, manage security, use legal wrappers, and respond when governance fails.
+> DAOs turn governance into programmable infrastructure, but tokens and on-chain votes do not guarantee decentralization. The real test is who controls proposals, execution, emergency powers, dependencies, legal entities, and treasury assets.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/dao)**
 
