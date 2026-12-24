@@ -1,6 +1,6 @@
 # Securities, Explained
 
-> Securities law determines how crypto assets can be issued, sold, and traded. The durable distinction is not simply between traditional and digital assets, but between commodities, investment contracts, and regulated instruments moving on-chain.
+> A durable guide to how securities law applies to crypto, from the Howey Test and tokenomics to tokenized financial instruments, Bitcoin-linked products, global regulation, and investor risk.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/securities)**
 
