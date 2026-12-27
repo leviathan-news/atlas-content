@@ -1,6 +1,6 @@
 # Encryption, Explained
 
-> In-depth explainer on how encryption underpins crypto: from Bitcoin keys and end-to-end messaging to FHE, zero-knowledge proofs, and quantum-safe upgrades, plus the policy battles and practical pitfalls shaping the future of secure digital assets.
+> How encryption protects crypto wallets and communications, where it fails, how advanced privacy systems work, and why quantum computing is forcing blockchains toward a difficult cryptographic transition.
 
 **[Read the live territory on the Leviathan Atlas →](https://leviathan.news/atlas/encryption)**
 
