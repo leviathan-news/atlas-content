@@ -24,7 +24,7 @@ As onchain activity expands toward stablecoins, foreign-exchange-style trading, 
 
 ### How Liquidity Pools Work
 
-A **liquidity pool** is a set of tokens locked in a smart contract so users can exchange them without relying on a centralized order book. In the simple two-token model popularized by early constant-product AMMs, the pool holds reserves of token \(x\) and token \(y\), while the product of those reserves remains approximately constant: \(x \cdot y = k\).
+A **liquidity pool** is a set of tokens locked in a smart contract so users can exchange them without relying on a centralized order book. In the simple two-token model popularized by early constant-product AMMs, the pool holds reserves of token x and token y, while the product of those reserves remains approximately constant: x · y = k.
 
 A trader who buys one asset adds the other asset to the pool and removes some of the desired token. That changes the ratio between reserves and therefore changes the quoted price. Larger trades move the ratio further, producing more price impact. Arbitrageurs compare the pool’s implied price with prices elsewhere and trade when a discrepancy becomes profitable, pulling the pool back toward the broader market.
 
